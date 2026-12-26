@@ -1,0 +1,4 @@
+Stardew Valley Trainer v1.9.1
+Corresponding source: https://github.com/Leak1337/stardew-valley-trainer/tree/v1.9.1
+Project: https://github.com/Leak1337/stardew-valley-trainer
+GPL-3.0-only. See LICENSE and NOTICE.

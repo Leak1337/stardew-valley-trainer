@@ -48,7 +48,7 @@ Copy-Item -LiteralPath (Join-Path $PSScriptRoot 'manifest.json') -Destination $d
 $translations = Join-Path $destination 'i18n'
 New-Item -ItemType Directory -Force -Path $translations | Out-Null
 Get-ChildItem -LiteralPath (Join-Path $PSScriptRoot 'i18n') -Filter '*.json' -File | Copy-Item -Destination $translations
-foreach ($name in 'LICENSE', 'NOTICE') {
+foreach ($name in 'LICENSE', 'NOTICE', 'SOURCE.txt') {
     Copy-Item -LiteralPath (Join-Path $PSScriptRoot $name) -Destination $destination
 }
 $notice = Get-Content -LiteralPath (Join-Path $destination 'NOTICE') -Raw

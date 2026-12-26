@@ -53,6 +53,8 @@ Search **Gifts** by a villager's display name or internal name. When an expansio
 
 Recognition is based on the loaded mod's SMAPI manifest. The compatibility profile describes how the trainer interacts with the mod. Check each add-on's own SMAPI and dependency requirements.
 
+Version 1.9.1 adds SMAPI update detection through Nexus Mods and GitHub. Its release ZIP includes the license, attribution and a link to the corresponding source.
+
 Version 1.9.0 was tested with a base-game save and in a separate profile with Expanded 1.15.11, Automate 2.4.5, UI Info Suite 2 2.3.7, Chests Anywhere 1.29.1, and Lookup Anything 1.50.0 loaded together. Ridgeside filters were tested with representative Content Patcher data. The full Ridgeside mod, NPC Map Locations, and the three visual mods were outside this playtest.
 
 You can mark up to three tiles you've reached on persistent maps, including mod maps. Waypoints are stored per save when you save the game. If the map disappears or the tile gets blocked, travel is unavailable.

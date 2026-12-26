@@ -53,6 +53,8 @@ Unter **Geschenke** kannst du nach Anzeigename oder internem Namen suchen. Gelad
 
 Die Erkennung nutzt das SMAPI-Manifest der geladenen Mod. Die Zusatzmods haben jeweils eigene SMAPI- und Installationsanforderungen.
 
+Version 1.9.1 ergänzt die Update-Erkennung in SMAPI über Nexus Mods und GitHub. Das ZIP enthält Lizenz, Namensnennung und einen Link zum passenden Quellcode.
+
 Version 1.9.0 wurde im Grundspiel sowie in einem separaten Profil mit Expanded 1.15.11, Automate 2.4.5, UI Info Suite 2 2.3.7, Chests Anywhere 1.29.1 und Lookup Anything 1.50.0 gemeinsam getestet. Die Ridgeside-Filter wurden mit repräsentativen Content-Patcher-Daten geprüft. Das vollständige Ridgeside Village, NPC Map Locations und die drei Grafikmods waren nicht Teil dieses Spieltests.
 
 Du kannst bis zu drei bereits erreichte Stellen auf dauerhaft verfügbaren Grundspiel- oder Mod-Karten markieren. Die Punkte werden beim regulären Speichern pro Spielstand übernommen. Eine fehlende Karte oder eine blockierte Stelle kann nicht als Reiseziel verwendet werden.
