@@ -33,7 +33,9 @@ foreach ($reference in $references) {
     }
 }
 
-$destination = Join-Path $PSScriptRoot 'dist\StardewValleyTrainer'
+$dist = Join-Path $PSScriptRoot 'dist'
+$stage = Join-Path $dist ([guid]::NewGuid().ToString('N'))
+$destination = Join-Path $stage 'StardewValleyTrainer'
 New-Item -ItemType Directory -Force -Path $destination | Out-Null
 $assembly = Join-Path $destination 'StardewValleyTrainer.dll'
 $referenceArgs = $references | ForEach-Object { "/reference:$_" }
@@ -46,4 +48,19 @@ Copy-Item -LiteralPath (Join-Path $PSScriptRoot 'manifest.json') -Destination $d
 $translations = Join-Path $destination 'i18n'
 New-Item -ItemType Directory -Force -Path $translations | Out-Null
 Get-ChildItem -LiteralPath (Join-Path $PSScriptRoot 'i18n') -Filter '*.json' -File | Copy-Item -Destination $translations
-Write-Output $destination
+foreach ($name in 'LICENSE', 'NOTICE') {
+    Copy-Item -LiteralPath (Join-Path $PSScriptRoot $name) -Destination $destination
+}
+$notice = Get-Content -LiteralPath (Join-Path $destination 'NOTICE') -Raw
+if (-not $notice.Contains('https://github.com/Leak1337/stardew-valley-trainer')) {
+    throw 'Missing source attribution in NOTICE.'
+}
+$archive = Join-Path $stage 'StardewValleyTrainer.zip'
+Compress-Archive -LiteralPath $destination -DestinationPath $archive
+$target = Join-Path $dist 'StardewValleyTrainer'
+if (Test-Path -LiteralPath $target) {
+    Move-Item -LiteralPath $target -Destination (Join-Path $stage 'previous')
+}
+Move-Item -LiteralPath $destination -Destination $target
+Move-Item -LiteralPath $archive -Destination (Join-Path $dist 'StardewValleyTrainer.zip') -Force
+Write-Output $target
