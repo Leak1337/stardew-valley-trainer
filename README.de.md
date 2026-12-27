@@ -1,6 +1,6 @@
 # Stardew Valley Trainer
 
-**[Direktdownload – StardewValleyTrainer.zip](https://github.com/Leak1337/stardew-valley-trainer/releases/latest/download/StardewValleyTrainer.zip)** | [Nexus Mods](https://www.nexusmods.com/stardewvalley/mods/57477)
+**[Direktdownload – StardewValleyTrainer-1.9.1.zip](https://github.com/Leak1337/stardew-valley-trainer/releases/download/v1.9.1/StardewValleyTrainer-1.9.1.zip)** | [Neueste Version](https://github.com/Leak1337/stardew-valley-trainer/releases/latest) | [Nexus Mods](https://www.nexusmods.com/stardewvalley/mods/57477)
 
 Das ZIP in `Mods` entpacken und Stardew Valley über SMAPI starten.
 
