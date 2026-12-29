@@ -26,20 +26,22 @@ No external trainer or extra modding framework is required beyond SMAPI. The tra
 
 ## Features
 
-| Tab | What you can do |
+All twelve tabs and their available tools are listed below. The detailed explanation, examples and edge cases can be expanded separately.
+
+| Tab | Available tools |
 |---|---|
-| **Player** | Add gold, restore or maintain health and energy, expand the backpack to 36 slots, adjust player-only movement speed and remove supported base-game debuffs. |
-| **World** | Fast travel, return to your last departure tile, advance or freeze the clock and change tomorrow's valley weather. |
-| **Items** | Search names or item IDs, choose quantity and quality, and add matching items to the inventory. |
-| **Farm** | Water planted soil, mature living crops, refill watering cans, pet/feed animals, repair fences and finish running machines. |
-| **Skills** | Add XP to Farming, Fishing, Mining, Foraging and Combat. |
-| **Friendship** | Add friendship points to villagers you have already met. |
-| **Gifts** | Search villagers and display their gift preferences, location, birthday, hearts and gifts given. Add suggested items one at a time. |
-| **Recipes** | Count learned recipes and unlock cooking or crafting recipes from loaded game data. |
-| **Community** | View actual Community Center bundles, acquire required ingredients, complete bundles or the center, find missing museum donations and complete journal quests. |
-| **Mods** | Inspect detected add-ons and compatibility profiles, save travel waypoints, and browse supported expansion content. |
-| **Equipment** | Change the selected tool's tier, enter a chosen mine floor and place a ladder down. |
-| **Fancy** | Random emotes, light shows, nearby villager emotes, and adjustable temporary luck and magnetism boosts. |
+| **Player** | • Add gold (custom amount)<br>• Restore health and energy immediately<br>• Maintain health / maintain energy (separate toggles)<br>• Upgrade backpack to 36 slots<br>• Remove supported base-game debuffs<br>• Apply or reset player-only movement speed bonus (1–20) |
+| **World** | • Fast travel: Farm, Pelican Town, Beach, Mine entrance, Railroad, Bus Stop, Cindersap Forest and Mountain (where unlocked/available)<br>• Return to last departure point<br>• Freeze time or advance in ten-minute steps<br>• Set tomorrow's valley weather: sunny, rain, storm or snow<br>• Expanded fast travel destinations when the expansion is detected |
+| **Items** | • Browse live game item catalog with icons and qualified IDs<br>• Search by display name, internal name or item ID<br>• Spawn selected quantity<br>• Select Normal, Silver, Gold or Iridium quality (where supported)<br>• Filter by detected expansion |
+| **Farm** | • Water planted soil<br>• Mature living crops<br>• Refill watering cans<br>• Feed animals or pet animals<br>• Repair damaged fences<br>• Finish eligible running machines, skipping machines reported by Automate |
+| **Skills** | • View current XP<br>• Add custom XP to Farming, Fishing, Mining, Foraging or Combat (base-game cap) |
+| **Friendship** | • Browse villagers you have met<br>• View their hearts<br>• Add custom friendship points |
+| **Gifts** | • Search villagers by display/internal name and supported expansion<br>• View location, birthday, hearts and gifts given today/this week<br>• Browse Loves, Likes, Neutral, Dislikes and Hates based on the live game data<br>• Add one suggested gift to inventory |
+| **Recipes** | • View learned and total cooking/crafting recipe counts<br>• Learn all cooking recipes<br>• Learn all crafting recipes<br>• Learn recipes filtered by detected expansion |
+| **Community** | • Browse Community Center bundles, including remixed bundles<br>• View missing ingredients, amounts and required quality<br>• Add a required item or get missing sets for manual donation<br>• Complete selected bundle or confirm completion of the center (not Joja route)<br>• Find missing museum donations and add finds for manual donation<br>• List active journal quests and confirm quest completion |
+| **Mods** | • List detected mods, versions and recognized compatibility profiles<br>• Browse supported expansion items and residents<br>• Mark, replace and travel to up to three saved waypoints on persistent maps |
+| **Equipment** | • Change selected axe, pickaxe, hoe, watering can or pan tier (supported levels; retains enchantments)<br>• Warp to an exact Mines floor (1–120)<br>• Warp to Skull Cavern floor (1–999; requires Skull Key)<br>• Place a ladder down on a clear adjacent tile where permitted<br>• Return to the mine entrance |
+| **Fancy** | • Random emote<br>• Light show<br>• Nearby villager emote party<br>• Lucky streak or Super magnet (temporary boosts; adjustable strength/duration)<br>• Clear temporary effects |
 
 <details>
 <summary><strong>Detailed feature guide — player, farming, gifts, quests, travel and more</strong></summary>
